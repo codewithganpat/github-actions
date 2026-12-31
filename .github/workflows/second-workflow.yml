@@ -9,7 +9,7 @@ jobs:
       - name: Hello World
         run: echo "Hello, world!"
   bye:
-    runs-on: ubuntu-latestgi
+    runs-on: ubuntu-latest
     steps:
       - name: Bye
         run: echo "Hello, bye"
