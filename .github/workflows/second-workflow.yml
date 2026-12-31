@@ -1,5 +1,7 @@
 name: second workflow
-on: push
+on: 
+  push:
+  workflow_dispatch:
 jobs:
   hello:
     runs-on: ubuntu-latest
@@ -7,7 +9,7 @@ jobs:
       - name: Hello World
         run: echo "Hello, world!"
   bye:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-latestgi
     steps:
       - name: Bye
         run: echo "Hello, bye"
