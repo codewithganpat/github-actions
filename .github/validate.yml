@@ -1,0 +1,13 @@
+name: validates files 
+on:
+  push:
+    jobs:
+      - validate:
+        runs-on: ubuntu-latest
+        steps:
+          - name: Checkout code
+            uses: actions/checkout@v4
+          - name: Validate html files
+            run: test -f index.html
+          - name: Validate js files
+            run: test -f script.js
