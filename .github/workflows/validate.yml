@@ -1,8 +1,8 @@
 name: validates files 
-on:
+on: 
   push:
-    jobs:
-      - validate:
+jobs:
+  validate:
         runs-on: ubuntu-latest
         steps:
           - name: Checkout code
@@ -10,4 +10,5 @@ on:
           - name: Validate html files
             run: test -f index.html
           - name: Validate js files
-            run: test -f script.js
+            run: test -f script.jsgit status
+            
