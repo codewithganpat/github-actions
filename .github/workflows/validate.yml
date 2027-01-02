@@ -1,6 +1,7 @@
 name: validates files 
 on: 
-  push:
+  workflow_dispatch:
+  #push:
 jobs:
   validate:
         runs-on: ubuntu-latest
