@@ -1,0 +1,29 @@
+name: jobs files 
+on: 
+  push:
+jobs:
+  validate-html:
+        runs-on: ubuntu-latest
+        steps:
+          - name: Checkout code
+            uses: actions/checkout@v4
+          - name: Validate html files
+            run: test -f index.html
+  validate-js:
+        runs-on: ubuntu-latest
+        steps:
+          - name: Checkout code
+            uses: actions/checkout@v4
+          - name: Validate js files
+            run: test -f script.js
+  validate-code:
+        needs: [validate-html, validate-js]
+        runs-on: ubuntu-latest
+        steps:
+          - name: Checkout code
+            uses: actions/checkout@v4
+          - name: Validate js code files
+            run: node --check script.js
+          - name: Validate js html files
+            run: npx htmlhint index.html
+            
