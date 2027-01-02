@@ -2,7 +2,8 @@
 name: first workflow
 
 on:
-  workflow_dispatch:
+  push:
+  #workflow_dispatch:
 
 jobs:
   first-job:
