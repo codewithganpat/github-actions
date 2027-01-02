@@ -1,6 +1,10 @@
 name: jobs files 
 on: 
-  push:
+  workflow_run:
+    workflows: ["first workflow"]
+    types:
+      - completed
+  #push:
 jobs:
   validate-html:
         runs-on: ubuntu-latest
